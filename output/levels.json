@@ -1,111 +1,111 @@
 {
-  "session": "2026-11-30",
-  "ref": "2026-11-27",
+  "session": "2026-12-02",
+  "ref": "2026-12-01",
   "fut": "INDZ26",
-  "fut_settle": 177800.0,
-  "ibov_close": 176602.23231240874,
-  "bova11": 174.01,
-  "fator": 1.0067822907553763,
+  "fut_settle": 175386.0,
+  "ibov_close": 174631.18,
+  "bova11": 171.87,
+  "fator": 1.0043223667159553,
   "walls": [
+    {
+      "strike": 171000,
+      "width": 2,
+      "fut": 171739.125
+    },
+    {
+      "strike": 172000,
+      "width": 1,
+      "fut": 172743.447
+    },
     {
       "strike": 173000,
       "width": 1,
-      "fut": 174173.336
+      "fut": 173747.769
     },
     {
       "strike": 174000,
       "width": 1,
-      "fut": 175180.119
+      "fut": 174752.092
     },
     {
       "strike": 175000,
-      "width": 2,
-      "fut": 176186.901
+      "width": 3,
+      "fut": 175756.414
     },
     {
       "strike": 176000,
       "width": 1,
-      "fut": 177193.683
+      "fut": 176760.737
     },
     {
       "strike": 177000,
       "width": 1,
-      "fut": 178200.465
+      "fut": 177765.059
     },
     {
       "strike": 178000,
       "width": 2,
-      "fut": 179207.248
-    },
-    {
-      "strike": 179000,
-      "width": 1,
-      "fut": 180214.03
-    },
-    {
-      "strike": 180000,
-      "width": 3,
-      "fut": 181220.812
+      "fut": 178769.381
     }
   ],
   "midwalls": [
-    174676.727,
-    175683.51,
-    176690.292,
-    177697.074,
-    178703.857,
-    179710.639,
-    180717.421
+    172241.286,
+    173245.608,
+    174249.931,
+    175254.253,
+    176258.575,
+    177262.898,
+    178267.22
   ],
-  "gamma_flip": 172323.677,
-  "max_gamma": 189534.8,
-  "min_gamma": 159842.2,
+  "gamma_flip": 169781.973,
+  "max_gamma": 185909.16,
+  "min_gamma": 161179.734,
   "series": {
-    "bova": 721,
-    "ibov": 160
+    "bova": 724,
+    "ibov": 154
   },
   "prob": {
     "expiry": "2026-12-04",
-    "iv_atm": 0.2711,
-    "p_up_expiry": 0.5578,
-    "sigma_day": 0.01708,
-    "band_up": 180836.811,
-    "band_down": 174763.189,
+    "iv_atm": 0.296,
+    "p_up_expiry": 0.5534,
+    "sigma_day": 0.01865,
+    "band_up": 178656.53,
+    "band_down": 172115.47,
     "pct": {
-      "p10": 169728.8,
-      "p25": 174369.2,
-      "p50": 178831.0,
-      "p75": 182935.9,
-      "p90": 186683.9
+      "p10": 169754.5,
+      "p25": 172920.9,
+      "p50": 176087.3,
+      "p75": 179077.8,
+      "p90": 181716.4
     }
   },
   "flows": {
-    "vanna_1pct_mi": 31582.6,
-    "charm_day_mi": -16292.8
+    "vanna_1pct_mi": 30038.8,
+    "charm_day_mi": -19614.2
   },
   "flow": {
-    "last_session": "2026-11-26",
-    "estrangeiro_dia_mi": -1463.0,
-    "estrangeiro_5d_mi": -4371.5,
-    "estrangeiro_21d_mi": -15398.2,
-    "institucional_dia_mi": 190.1,
-    "pessoa_fisica_dia_mi": -1226.3,
+    "last_session": "2026-11-27",
+    "estrangeiro_dia_mi": 1729.2,
+    "estrangeiro_5d_mi": -4094.0,
+    "estrangeiro_21d_mi": -11630.2,
+    "institucional_dia_mi": 970.6,
+    "pessoa_fisica_dia_mi": -716.1,
     "lag_note": "defasagem de 2 pregões (dado público mais recente da B3)"
   },
   "vp": {
     "ticker": "WINZ26",
     "d1": {
-      "poc": 184000.0,
-      "vah": 185570.0,
-      "val": 178365.0,
-      "volume": 22652962
+      "poc": 180500.0,
+      "vah": 181290.0,
+      "val": 177015.0,
+      "volume": 20989845
     },
     "comp": {
       "days": 5,
-      "poc": 166150.0,
-      "vah": 174255.0,
-      "val": 165185.0,
-      "volume": 108099737
+      "poc": 178220.0,
+      "vah": 183095.0,
+      "val": 172970.0,
+      "volume": 105459096
     }
   },
   "bt": {
