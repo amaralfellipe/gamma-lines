@@ -1,5 +1,5 @@
 {
-  "session": "2026-12-04",
+  "session": "2026-12-07",
   "ref": "2026-12-03",
   "fut": "INDZ26",
   "fut_settle": 171506.0,
@@ -84,12 +84,12 @@
     "charm_day_mi": -24684.4
   },
   "flow": {
-    "last_session": "2026-12-02",
-    "estrangeiro_dia_mi": -1289.3,
-    "estrangeiro_5d_mi": -2162.6,
-    "estrangeiro_21d_mi": -10928.9,
-    "institucional_dia_mi": -385.2,
-    "pessoa_fisica_dia_mi": 436.0,
+    "last_session": "2026-12-03",
+    "estrangeiro_dia_mi": -608.4,
+    "estrangeiro_5d_mi": -1308.0,
+    "estrangeiro_21d_mi": -11146.5,
+    "institucional_dia_mi": -848.2,
+    "pessoa_fisica_dia_mi": 450.5,
     "lag_note": "defasagem de 2 pregões (dado público mais recente da B3)"
   },
   "vp": {
