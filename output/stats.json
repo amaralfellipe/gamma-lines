@@ -1,12 +1,12 @@
 {
-  "n_days": 118,
+  "n_days": 119,
   "walls": {
     "1": {
-      "toques": 219,
+      "toques": 220,
       "rejeitou": 110,
-      "rompeu": 106,
+      "rompeu": 107,
       "neutro": 3,
-      "taxa_rejeicao": 0.509
+      "taxa_rejeicao": 0.507
     },
     "2": {
       "toques": 98,
@@ -24,18 +24,18 @@
     }
   },
   "bands": {
-    "days": 118,
-    "inside": 75,
-    "taxa_dentro": 0.636
+    "days": 119,
+    "inside": 76,
+    "taxa_dentro": 0.639
   },
   "poc": {
-    "days": 116,
-    "touched": 66,
-    "taxa_ima": 0.569
+    "days": 117,
+    "touched": 67,
+    "taxa_ima": 0.573
   },
   "va": {
-    "open_inside": 41,
-    "taxa_rotacao": 0.366,
+    "open_inside": 42,
+    "taxa_rotacao": 0.357,
     "open_outside": 75,
     "taxa_tendencia": 0.84
   },
@@ -52,11 +52,11 @@
       "taxa_rejeicao": 0.511
     },
     "neg": {
-      "toques": 97,
+      "toques": 98,
       "rejeitou": 57,
-      "rompeu": 39,
+      "rompeu": 40,
       "neutro": 1,
-      "taxa_rejeicao": 0.594
+      "taxa_rejeicao": 0.588
     },
     "comprador": {
       "toques": 176,
@@ -66,11 +66,11 @@
       "taxa_rejeicao": 0.566
     },
     "vendedor": {
-      "toques": 191,
+      "toques": 192,
       "rejeitou": 91,
-      "rompeu": 97,
+      "rompeu": 98,
       "neutro": 3,
-      "taxa_rejeicao": 0.484
+      "taxa_rejeicao": 0.481
     }
   },
   "gaps": {
@@ -80,9 +80,9 @@
       "taxa_fechou": 0.935
     },
     "300_700": {
-      "n": 35,
+      "n": 36,
       "fechou": 29,
-      "taxa_fechou": 0.829
+      "taxa_fechou": 0.806
     },
     "700_1500": {
       "n": 35,
@@ -153,11 +153,11 @@
       "vol_pct": 8.0
     },
     "15": {
-      "toques": 10,
+      "toques": 11,
       "rejeitou": 7,
-      "rompeu": 3,
+      "rompeu": 4,
       "neutro": 0,
-      "taxa_rejeicao": 0.7,
+      "taxa_rejeicao": 0.636,
       "vol_pct": 7.6
     },
     "16": {
@@ -174,7 +174,7 @@
       "rompeu": 1,
       "neutro": 2,
       "taxa_rejeicao": 0.5,
-      "vol_pct": 4.0
+      "vol_pct": 4.1
     },
     "18": {
       "toques": 5,
@@ -186,5 +186,5 @@
     }
   },
   "desde": "2026-06-16",
-  "ate": "2026-12-15"
+  "ate": "2026-12-16"
 }

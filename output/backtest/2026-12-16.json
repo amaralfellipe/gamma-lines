@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "session": "2026-12-16",
+ "open": 163260.0,
+ "high": 163565.0,
+ "low": 163080.0,
+ "close": 163135.0,
+ "regime": "neg",
+ "fluxo": "vendedor",
+ "vol_h": {
+  "15": 29134,
+  "16": 58851,
+  "17": 56855
+ },
+ "walls": [
+  {
+   "outcome": "rompeu",
+   "side": "abaixo",
+   "mfe": 202.3,
+   "hora": 1549,
+   "width": 1,
+   "level": 163282.265
+  }
+ ],
+ "bands": {
+  "inside": true,
+  "broke_up": false,
+  "broke_down": false
+ },
+ "flip": {
+  "crossed_down": false,
+  "extra_drop": null
+ },
+ "poc": {
+  "touched": true
+ },
+ "va": {
+  "open_inside": true,
+  "close_inside": false
+ }
+}
