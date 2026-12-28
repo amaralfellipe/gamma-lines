@@ -1,65 +1,65 @@
 {
-  "session": "2026-12-25",
+  "session": "2026-12-28",
   "ref": "2026-12-23",
   "fut": "INDG27",
   "fut_settle": 169707.0,
-  "ibov_close": 166987.43,
+  "ibov_close": 166213.8618810166,
   "bova11": 164.69,
-  "fator": 1.0162860761435757,
+  "fator": 1.0210159253834312,
   "walls": [
     {
       "strike": 163000,
       "width": 2,
-      "fut": 165654.63
+      "fut": 166425.596
     },
     {
       "strike": 164000,
       "width": 1,
-      "fut": 166670.916
+      "fut": 167446.612
     },
     {
       "strike": 165000,
       "width": 3,
-      "fut": 167687.203
+      "fut": 168467.628
     },
     {
       "strike": 166000,
       "width": 2,
-      "fut": 168703.489
+      "fut": 169488.644
     },
     {
       "strike": 167000,
       "width": 1,
-      "fut": 169719.775
+      "fut": 170509.66
     },
     {
       "strike": 168000,
       "width": 1,
-      "fut": 170736.061
+      "fut": 171530.675
     },
     {
       "strike": 169000,
       "width": 1,
-      "fut": 171752.347
+      "fut": 172551.691
     },
     {
       "strike": 170000,
       "width": 1,
-      "fut": 172768.633
+      "fut": 173572.707
     }
   ],
   "midwalls": [
-    166162.773,
-    167179.06,
-    168195.346,
-    169211.632,
-    170227.918,
-    171244.204,
-    172260.49
+    166936.104,
+    167957.12,
+    168978.136,
+    169999.152,
+    171020.168,
+    172041.183,
+    173062.199
   ],
-  "gamma_flip": 170266.224,
-  "max_gamma": 177683.229,
-  "min_gamma": 159694.287,
+  "gamma_flip": 171466.285,
+  "max_gamma": 179380.299,
+  "min_gamma": 160373.115,
   "series": {
     "bova": 550,
     "ibov": 80
@@ -80,16 +80,16 @@
     }
   },
   "flows": {
-    "vanna_1pct_mi": 18272.6,
-    "charm_day_mi": -5179.7
+    "vanna_1pct_mi": 18257.3,
+    "charm_day_mi": -5171.6
   },
   "flow": {
-    "last_session": "2026-12-21",
-    "estrangeiro_dia_mi": -408.0,
-    "estrangeiro_5d_mi": -1869.7,
-    "estrangeiro_21d_mi": -21079.1,
-    "institucional_dia_mi": 172.5,
-    "pessoa_fisica_dia_mi": -17.9,
+    "last_session": "2026-12-24",
+    "estrangeiro_dia_mi": -1457.7,
+    "estrangeiro_5d_mi": -1382.4,
+    "estrangeiro_21d_mi": -21036.9,
+    "institucional_dia_mi": 756.0,
+    "pessoa_fisica_dia_mi": 465.1,
     "lag_note": "defasagem de 2 pregões (dado público mais recente da B3)"
   },
   "vp": {
